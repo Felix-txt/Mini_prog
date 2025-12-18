@@ -1,0 +1,14 @@
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\bin\Debug\net8.0\Mini_kuk.exe
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\bin\Debug\net8.0\Mini_kuk.deps.json
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\bin\Debug\net8.0\Mini_kuk.runtimeconfig.json
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\bin\Debug\net8.0\Mini_kuk.dll
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\bin\Debug\net8.0\Mini_kuk.pdb
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\Mini_kuk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\Mini_kuk.AssemblyInfoInputs.cache
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\Mini_kuk.AssemblyInfo.cs
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\Mini_kuk.csproj.CoreCompileInputs.cache
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\Mini_kuk.dll
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\refint\Mini_kuk.dll
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\Mini_kuk.pdb
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\Mini_kuk.genruntimeconfig.cache
+C:\Users\felix.mikaelsson\Desktop\programmering2\Mini_kuk\obj\Debug\net8.0\ref\Mini_kuk.dll
